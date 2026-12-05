@@ -1,8 +1,9 @@
 **Submission Header:** Problem 5 – Autonomous Portfolio Management System  
 **Candidate Name:** Mayank Sharad Gomase  
 **Institution & Roll Identifier:** VIT Bhopal | 23BAI10477  
-**GitHub Repository Link:** [Your Public GitHub URL]  
-**Target Commit Hash:** [Exact 7-to-40 character SHA]
+**GitHub Repository Link:** https://github.com/Mayankg-13/yubi-challenge-apms-23bai10477
+**Target Commit Hash:** 1eceb3a30c9cb67200b65d514c3b7434a35be792
+
 
 ## 1. Problem Definition
 Autonomous wealth management requires continuous multi-account rebalancing across volatile regimes without ever executing unsuitable, concentrated, illiquid, or unauthorized trades. The core engineering challenge is guaranteeing hard compliance invariants across 50 heterogeneous client accounts over 504 trading days—even under market crashes, credit defaults, KYC expirations, rogue agent proposals, and prompt-injection attacks.
